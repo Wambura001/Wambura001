@@ -1,17 +1,56 @@
-# Hi, I'm Sirincha Meshack Wambura
-### Data Science & Machine Learning Engineer
+<h1 align="center">Sirincha Meshack Wambura</h1>
+<h3 align="center">Data Science & Machine Learning · Finance ML · Korean NLP · Production-ready pipelines</h3>
 
-I build end-to-end machine learning pipelines, deep learning models, and NLP solutions to help organisations make data driven decisions.
+<p align="center">
+  <a href="https://www.linkedin.com/in/wambura-meshack-921a73237"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:wambura@v.kduniv.ac.kr"><img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Based%20in-South%20Korea-CD2E3A" alt="Based in South Korea">
+  <img src="https://img.shields.io/badge/Open%20to-Data%20%2F%20ML%20internships-2EA44F" alt="Open to internships">
+</p>
 
-### Core Technical Stack
-- **Data Collection & Querying:** SQL, Web Scraping (BeautifulSoup), REST API Integration
-- **Data Cleaning & Manipulation:** Pandas, NumPy, Data Imputation, Outlier Detection, Feature Scaling & Transformation
-- **Languages & Analysis:** Python, SQL, Pandas, NumPy, Statistics
-- **Machine Learning & Deep Learning:** PyTorch, Scikit-Learn, LSTM, Decision Trees, Ensemble Learning (Bagging/Boosting)
-- **NLP & LLMs:** FinBERT, LLM Calibration, Transformer Ensembles
-- **Computer Vision & Tools:** OpenCV, Jupyter, Tableau, Power BI
-- **Visualization & BI:** Tableau, Power BI, Matplotlib, Seaborn
+---
 
-### Featured Machine Learning Projects
+I build machine-learning systems **end to end**: I collect and clean the data, train and honestly evaluate
+the model, then serve the results through an API or dashboard that people can actually use. Most of my work
+is in **finance**: market prediction from news, customer churn and lifetime value, risk metrics. A lot of it
+involves **Korean-language data**.
 
-Please click the links below to view projects. Thank you
+- 🎓 B.S. Smart Computing, **Kyungdong University** (Sept 2023 – Aug 2027)
+- 🔎 **Looking for:** Data Science / ML / Data Engineering internships from **Dec 2026**, in Korea (Busan preferred) or remote
+- 🧪 **How I work:** leakage-free validation, honest baselines, and reproducible code with a README you can run
+
+---
+
+## ⭐ Featured projects
+
+| Project | What it does | Stack | Highlight |
+|---|---|---|---|
+| **[Can Korean News Predict Swiss Markets?](https://github.com/Wambura001/lstm-vs-finbert-algorithmic-trading)**<br><sub>Bachelor's thesis</sub> | Scores Korean financial news with FinBERT and tests whether it predicts next-day moves of the Swiss market | PyTorch · KR-FinBERT · FastAPI · Next.js | 5,356 articles; sentiment lifted LSTM accuracy **57.9% → 63.2%** in walk-forward tests, reported against a naive baseline |
+| **[Bank Churn & Lifetime-Value Engine](https://github.com/Wambura001/TensorFlow-Banking-Customer-Churn-Lifetime-Value-CLV-Prediction)** | One multi-task neural network predicts churn risk **and** 12-month customer value, then ranks customers by revenue at risk | TensorFlow · scikit-learn · FastAPI · Power BI | REST API + 4-tier retention action matrix |
+| **[Poisoning Attacks on NLP Trading Pipelines](https://github.com/Wambura001/Adversarial-Poisoning-Attacks-on-NLP-Driven-Quant-Pipelines)** | Shows how hidden characters and Korean forum slang fool a FinBERT → LSTM trading system, and builds a defence | FinBERT · LSTM · Streamlit | Embedding-distance guardrail quarantines poisoned text and recovers most of the lost returns in backtests |
+| **[LLM Overconfidence Calibration](https://github.com/Wambura001/llm-ensemble-calibration)** | Asks three open LLMs the same question and uses their disagreement as a real confidence score | Llama · Phi · Gemma · Python | Evaluated on TruthfulQA with Expected Calibration Error (ECE) |
+| **[US & Korea Market Data Pipeline](https://github.com/Wambura001/fin-market-pipeline)**<br><sub>🆕 new</sub> | Daily ELT pipeline: prices + macro data → tested warehouse → risk dashboard (volatility, drawdown, Sharpe, USD correlations) | DuckDB · dbt · Prefect · Streamlit · GitHub Actions | 30 automated data tests; runs every weekday |
+| **[Korean Fintech Funnel Analytics](https://github.com/Wambura001/GA4-BigQuerySQL-Trading-Funnel-Optimization)** | Analyses user drop-off on a simulated Korean trading platform using GA4 event data | BigQuery SQL · Power BI · DAX | Bilingual (EN/KO) report; funnel, device and regional analysis |
+
+<sub>More: [house-price valuation (linear vs. XGBoost)](https://github.com/Wambura001/real-estate-price-prediction) · [inventory stock-out alert system (SQL Server + Power BI)](https://github.com/Wambura001/automatic_logistic_restock_system) · [network security assessment](https://github.com/Wambura001/security-assessment-)</sub>
+
+---
+
+## 🛠️ Tech stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python, SQL, TypeScript, C++, Java |
+| **Data** | pandas, NumPy, BigQuery, SQL Server, DuckDB, dbt, BeautifulSoup, REST APIs |
+| **Machine learning** | scikit-learn, XGBoost, PyTorch, TensorFlow / Keras, LSTM, ensembles (bagging / boosting) |
+| **NLP & LLMs** | Hugging Face Transformers, FinBERT / KR-FinBERT, LLM evaluation & calibration |
+| **Serving & orchestration** | FastAPI, Streamlit, Next.js, Prefect, GitHub Actions |
+| **BI & visualisation** | Power BI (DAX), Tableau, Matplotlib, Seaborn, Plotly |
+| **Also** | OpenCV, ROS 2, Unity |
+
+---
+
+## 📫 Let's talk
+
+I'm happy to walk through any of these projects: the design choices, what didn't work, and what I'd do next.
+The fastest way to reach me is **[LinkedIn](https://www.linkedin.com/in/wambura-meshack-921a73237)** or **wambura@v.kduniv.ac.kr**.
