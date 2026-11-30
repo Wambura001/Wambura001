@@ -2,7 +2,7 @@
 <h3 align="center">Data Science & Machine Learning · Finance ML · Korean NLP · Production-ready pipelines</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/wambura-meshack-921a73237"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/sirincha-meshack-wambura"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:wambura@v.kduniv.ac.kr"><img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Based%20in-South%20Korea-CD2E3A" alt="Based in South Korea">
   <img src="https://img.shields.io/badge/Open%20to-Data%20%2F%20ML%20roles-2EA44F" alt="Open to work">
@@ -54,4 +54,4 @@ involves **Korean-language data**.
 ## 📫 Let's talk
 
 I'm happy to walk through any of these projects: the design choices, what didn't work, and what I'd do next.
-The fastest way to reach me is **[LinkedIn](https://www.linkedin.com/in/wambura-meshack-921a73237)** or **wambura@v.kduniv.ac.kr**.
+The fastest way to reach me is **[LinkedIn](https://www.linkedin.com/in/sirincha-meshack-wambura)** or **wambura@v.kduniv.ac.kr**.
